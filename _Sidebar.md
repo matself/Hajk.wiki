@@ -11,6 +11,9 @@
 - [[Kartinställningar]]
 - [[Kartinställningar-Inställningar]]
 
+**Dokumenthanteraren (Admin-flik)**
+- [[Dokumenthanteraren-(admin-flik)]]
+
 **Verktyg**
 - [[Verktyg]]
 - [[Verktyg-Rita]]

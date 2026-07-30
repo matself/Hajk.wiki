@@ -15,6 +15,10 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Kartinställningar]] — kartval, Ritordning, Lagerväljare, Teman
 - [[Kartinställningar-Inställningar]] — panelen "Inställningar" (kartvy, interaktioner, sidopanel, färgtema)
 
+## Dokumenthanteraren (Admin-flik)
+
+- [[Dokumenthanteraren-(admin-flik)]] — den fristående toppnivåfliken där dokument/kapitel faktiskt skrivs. Inte att förväxla med verktyget nedan som råkar heta likadant.
+
 ## Verktyg
 
 - [[Verktyg]] — översikt: det gemensamma mönstret alla verktygsformulär delar
