@@ -4,8 +4,9 @@ Det här dokumentet beskriver skalet runt lagerformulären i Admin — fliken **
 
 - [WMS-lagerformulär](WMS-lagerformulär) + [WMS-lagerinställningar](WMS-lagerinställningar) (WMS)
 - [WMTS-lagerformulär](WMTS-lagerformulär) (WMTS)
+- [XYZ-lagerformulär](XYZ-lagerformulär) (XYZ)
 
-WMTS, ArcGIS, Vektor och XYZ har egna formulärkomponenter (`arcgislayerform.jsx`, `vectorlayerform.jsx`, `xyzlayerform.jsx`) men delar samma skal och samma Metadata/Infodokument/Tidslinjedatum-mönster som redan beskrivits för WMS/WMTS.
+ArcGIS och Vektor har egna formulärkomponenter (`arcgislayerform.jsx`, `vectorlayerform.jsx`) men delar samma skal och samma Metadata/Infodokument/Tidslinjedatum-mönster som redan beskrivits för WMS/WMTS/XYZ — inte ännu dokumenterade var för sig.
 
 ## Layout
 

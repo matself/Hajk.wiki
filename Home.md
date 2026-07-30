@@ -8,6 +8,7 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[WMS-lagerformulär]] — huvudformuläret för WMS-lager
 - [[WMS-lagerinställningar]] — per-lager-dialogen ("Inställningar för lager") för WMS
 - [[WMTS-lagerformulär]] — formuläret för WMTS-lager
+- [[XYZ-lagerformulär]] — formuläret för XYZ/slippy tile-lager
 
 ## Kartinställningar
 

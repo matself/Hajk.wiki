@@ -5,6 +5,7 @@
 - [[WMS-lagerformulär]]
 - [[WMS-lagerinställningar]]
 - [[WMTS-lagerformulär]]
+- [[XYZ-lagerformulär]]
 
 **Kartinställningar**
 - [[Kartinställningar]]
