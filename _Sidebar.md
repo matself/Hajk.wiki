@@ -1,0 +1,31 @@
+**[[Home]]**
+
+**Lagerhanteraren**
+- [[Lagerhanteraren]]
+- [[WMS-lagerformulär]]
+- [[WMS-lagerinställningar]]
+- [[WMTS-lagerformulär]]
+
+**Kartinställningar**
+- [[Kartinställningar]]
+- [[Kartinställningar-Inställningar]]
+
+**Verktyg**
+- [[Verktyg]]
+- [[Verktyg-Rita]]
+- [[Verktyg-Mät]]
+- [[Verktyg-Dummy]]
+- [[Verktyg-Om-kartan]]
+- [[Verktyg-Dela]]
+- [[Verktyg-Positionera]]
+- [[Verktyg-Bokmärken]]
+- [[Verktyg-Tyck-till-(e-post)]]
+- [[Verktyg-Snabbval]]
+- [[Verktyg-Visa-koordinat]]
+- [[Verktyg-Lagerjämförare]]
+- [[Verktyg-OSM-sökning]]
+- [[Verktyg-Infoklick]]
+- [[Verktyg-Informationsdialoger]]
+- [[Verktyg-Utskrift]]
+- [[Verktyg-Dokumenthanterare]]
+- [[Verktyg-Sök]]
