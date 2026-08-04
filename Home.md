@@ -9,6 +9,8 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[WMS-lagerinställningar]] — per-lager-dialogen ("Inställningar för lager") för WMS
 - [[WMTS-lagerformulär]] — formuläret för WMTS-lager
 - [[XYZ-lagerformulär]] — formuläret för XYZ/slippy tile-lager
+- [[Vektor-lagerformulär]] — formuläret för Vektor-lager (WFS/GeoJSON)
+- [[ArcGIS-lagerformulär]] — formuläret för ArcGIS MapServer-lager
 
 ## Kartinställningar
 
@@ -35,6 +37,7 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Lagerjämförare]]
 - [[Verktyg-OSM-sökning]]
 - [[Verktyg-Infoklick]]
+- [[Infoklick-Mallformat]] — syntaxreferens för Inforuta/Infobox-mallarna (platshållare, villkorsblock, filter, länkar m.m.)
 - [[Verktyg-Informationsdialoger]]
 - [[Verktyg-Utskrift]]
 - [[Verktyg-Dokumenthanterare]]
