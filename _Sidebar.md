@@ -6,6 +6,8 @@
 - [[WMS-lagerinställningar]]
 - [[WMTS-lagerformulär]]
 - [[XYZ-lagerformulär]]
+- [[Vektor-lagerformulär]]
+- [[ArcGIS-lagerformulär]]
 
 **Kartinställningar**
 - [[Kartinställningar]]
@@ -29,6 +31,7 @@
 - [[Verktyg-Lagerjämförare]]
 - [[Verktyg-OSM-sökning]]
 - [[Verktyg-Infoklick]]
+- [[Infoklick-Mallformat]]
 - [[Verktyg-Informationsdialoger]]
 - [[Verktyg-Utskrift]]
 - [[Verktyg-Dokumenthanterare]]
