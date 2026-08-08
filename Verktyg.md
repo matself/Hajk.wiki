@@ -12,7 +12,7 @@ Det här är panelen som öppnas via knappen **Verktyg** i [Kartinställningar](
 
 | Codename | Visningsnamn | Formulärfil |
 |---|---|---|
-| bookmarks | Bokmärken | `tools/bookmarks.jsx` |
+| bookmarks | Platser | `tools/bookmarks.jsx` |
 | buffer | Buffra | `tools/buffer.jsx` |
 | anchor | Dela | `tools/anchor.jsx` |
 | documenthandler | Dokumenthanterare | `tools/MenuEditor/menuEditor.jsx` |
@@ -30,7 +30,7 @@ Det här är panelen som öppnas via knappen **Verktyg** i [Kartinställningar](
 | location | Positionera | `tools/location.jsx` |
 | edit | Redigera | `tools/edit.jsx` |
 | sketch | Rita | `tools/sketch.jsx` |
-| preset | Snabbval | `tools/preset.jsx` |
+| preset | Genvägar | `tools/preset.jsx` |
 | search | Sök | `tools/search.jsx` |
 | timeslider | Tidslinje | `tools/timeslider.jsx` |
 | collector | Tyck till | `tools/collector.jsx` |
@@ -75,9 +75,9 @@ Färdiga hittills:
 - [Om kartan (information)](Verktyg-Om-kartan)
 - [Dela (anchor)](Verktyg-Dela)
 - [Positionera (location)](Verktyg-Positionera)
-- [Bokmärken (bookmarks)](Verktyg-Bokmärken)
+- [Platser (bookmarks)](Verktyg-Platser)
 - [Tyck till e-post (mailform)](Verktyg-Tyck-till-(e-post))
-- [Snabbval (preset)](Verktyg-Snabbval)
+- [Genvägar (preset)](Verktyg-Genvägar)
 - [Visa koordinat (coordinates)](Verktyg-Visa-koordinat)
 - [Lagerjämförare (layercomparer)](Verktyg-Lagerjämförare)
 - [OSM-sökning (osmsearch)](Verktyg-OSM-sökning)
@@ -89,4 +89,4 @@ Färdiga hittills:
 
 ---
 
-*Detta dokument beskriver läget i koden per 2026-07-30. Om `tooloptions.jsx` ändras (nytt verktyg tillagt/borttaget) bör tabellen ovan uppdateras.*
+*Detta dokument beskriver läget i koden per 2026-08-08. Om `tooloptions.jsx` ändras (nytt verktyg tillagt/borttaget) bör tabellen ovan uppdateras.*

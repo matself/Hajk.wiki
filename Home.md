@@ -30,9 +30,9 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Om-kartan]]
 - [[Verktyg-Dela]]
 - [[Verktyg-Positionera]]
-- [[Verktyg-Bokmärken]]
+- [[Verktyg-Platser]]
 - [[Verktyg-Tyck-till-(e-post)]]
-- [[Verktyg-Snabbval]]
+- [[Verktyg-Genvägar]]
 - [[Verktyg-Visa-koordinat]]
 - [[Verktyg-Lagerjämförare]]
 - [[Verktyg-OSM-sökning]]
@@ -42,6 +42,10 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Utskrift]]
 - [[Verktyg-Dokumenthanterare]]
 - [[Verktyg-Sök]]
+
+## Övrigt
+
+- [[Client-URL-parametrar]] — referens för query-/hash-parametrarna som styr djuplänkar (`m`, `x`, `y`, `z`, `l`, `gl`, `f`, `p`, `q`, `q_pc`, `clean`, `enableAppStateInHash`), delad av Dela och Genvägar
 
 ---
 

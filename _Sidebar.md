@@ -24,9 +24,9 @@
 - [[Verktyg-Om-kartan]]
 - [[Verktyg-Dela]]
 - [[Verktyg-Positionera]]
-- [[Verktyg-Bokmärken]]
+- [[Verktyg-Platser]]
 - [[Verktyg-Tyck-till-(e-post)]]
-- [[Verktyg-Snabbval]]
+- [[Verktyg-Genvägar]]
 - [[Verktyg-Visa-koordinat]]
 - [[Verktyg-Lagerjämförare]]
 - [[Verktyg-OSM-sökning]]
@@ -36,3 +36,6 @@
 - [[Verktyg-Utskrift]]
 - [[Verktyg-Dokumenthanterare]]
 - [[Verktyg-Sök]]
+
+**Övrigt**
+- [[Client-URL-parametrar]]
