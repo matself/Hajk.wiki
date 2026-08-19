@@ -36,6 +36,8 @@
 - [[Verktyg-Utskrift]]
 - [[Verktyg-Dokumenthanterare]]
 - [[Verktyg-Sök]]
+- [[Verktyg-Google-Street-View]]
+- [[Verktyg-Mapillary-gatuvy]]
 
 **Övrigt**
 - [[Client-URL-parametrar]]

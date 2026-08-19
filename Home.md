@@ -42,6 +42,8 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Utskrift]]
 - [[Verktyg-Dokumenthanterare]]
 - [[Verktyg-Sök]]
+- [[Verktyg-Google-Street-View]]
+- [[Verktyg-Mapillary-gatuvy]]
 
 ## Övrigt
 
