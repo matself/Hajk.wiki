@@ -13,7 +13,7 @@ Konfigurationsformulär: `apps/admin/src/views/tools/coordinates.jsx`, codename 
 
   Rutan visar avrundad höjd (2 decimaler), "Ingen höjddata" om Lantmäteriet svarar utan höjdvärde för punkten, eller "Kunde inte hämta markhöjd" om själva anropet misslyckas (fel användarnamn/lösenord, proxyn inte aktiverad i backend, nätverksfel med mera) — de två felfallen särskils så att användaren inte tror att en trasig uppkoppling betyder att det saknas data.
 
-  **Krävs i backend:** proxyn måste slås på separat i `apps/backend/.env` med `LANTMATERIET_MARKHOJD_ACTIVE=true` (avstängd som standard). `LANTMATERIET_MARKHOJD_BASE_URL` kan sättas för att peka mot Lantmäteriets test-/verifieringsmiljö (`api-ver.lantmateriet.se`) istället för produktion. Är proxyn inte aktiverad i backend fungerar inte funktionen även om den är påslagen här i Admin.
+  **Krävs i backend:** proxyn måste slås på separat i `apps/backend/.env` med `LANTMATERIET_MARKHOJD_ACTIVE=true` (avstängd som standard). `LANTMATERIET_MARKHOJD_BASE_URL` kan sättas för att peka mot Lantmäteriets test-/verifieringsmiljö (`api-ver.lantmateriet.se`) istället för produktion. Är proxyn inte aktiverad i backend fungerar inte funktionen även om den är påslagen här i Admin — se `apps/backend/.env.example`.
 
 ---
 

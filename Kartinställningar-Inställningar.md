@@ -97,4 +97,4 @@ Styr den huvudsakliga sidopanelen (drawer) där verktyg med `target: "toolbar"` 
 
 ---
 
-*Detta dokument beskriver läget i koden per 2026-08-08. Om `mapoptions.jsx` ändras bör denna guide uppdateras i samma PR.*
+*Detta dokument beskriver läget i koden per 2026-07-30. Om `mapoptions.jsx` ändras bör denna guide uppdateras i samma PR.*

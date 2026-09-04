@@ -9,4 +9,4 @@ Konfigurationsformulär: `apps/admin/src/views/tools/anchor.jsx`, codename `anch
 
 ---
 
-*Detta dokument beskriver läget i koden per 2026-08-08.*
+*Detta dokument beskriver läget i koden per 2026-07-30.*

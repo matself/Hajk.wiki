@@ -2,7 +2,7 @@
 
 Det här dokumentet beskriver hela formateringsspråket som kan användas i ett lagers Inforuta (se [WMS-lagerinställningar](WMS-lagerinställningar), [Vektor-lagerformulär](Vektor-lagerformulär), [ArcGIS-lagerformulär](ArcGIS-lagerformulär)) eller i kartans Infobox-åsidosättande ([Kartinställningar](Kartinställningar)) — d.v.s. innehållet som visas i infoklick-popupen när en användare klickar på ett objekt i kartan. Se [Verktyg-Infoklick](Verktyg-Infoklick) för verktygets egna (globala) inställningar, t.ex. `Tillåt HTML i infoclick` och `Tillåt fler tecken... som del av infoclicks placeholder`, som båda påverkar hur nedanstående syntax tolkas.
 
-All rendering sker klientsidan i [FeaturePropsParsing.jsx](https://github.com/matself/Hajk/blob/master/apps/client/src/components/FeatureInfo/FeaturePropsParsing.jsx). Mallen är i grunden Markdown (GitHub-flavored, tabeller med `| a | b |` fungerar alltid) med några Hajk-specifika tillägg beskrivna nedan.
+All rendering sker klientsidan i [`FeaturePropsParsing.jsx`](https://github.com/matself/Hajk/blob/master/apps/client/src/components/FeatureInfo/FeaturePropsParsing.jsx). Mallen är i grunden Markdown (GitHub-flavored, tabeller med `| a | b |` fungerar alltid) med några Hajk-specifika tillägg beskrivna nedan.
 
 ## Platshållare — `{attributnamn}`
 

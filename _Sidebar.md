@@ -30,6 +30,8 @@
 - [[Verktyg-Visa-koordinat]]
 - [[Verktyg-Lagerjämförare]]
 - [[Verktyg-OSM-sökning]]
+- [[Verktyg-Adressök]]
+- [[Verktyg-Detaljplan]]
 - [[Verktyg-Infoklick]]
 - [[Infoklick-Mallformat]]
 - [[Verktyg-Informationsdialoger]]
@@ -38,6 +40,9 @@
 - [[Verktyg-Sök]]
 - [[Verktyg-Google-Street-View]]
 - [[Verktyg-Mapillary-gatuvy]]
+- [[Verktyg-Externa-kartlänkar]]
 
 **Övrigt**
 - [[Client-URL-parametrar]]
+- [[Meddelanden-vid-kartstart]]
+- [[Dölja-verktyg-i-Admin]]

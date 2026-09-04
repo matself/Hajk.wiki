@@ -2,7 +2,7 @@
 
 Formuläret i Admin (Lagerhanteraren) för att lägga till och redigera ArcGIS MapServer-lager. Precis som Vektor finns ingen separat per-lager-dialog — samtliga inställningar, inklusive Inforuta, ligger direkt i det här formuläret.
 
-Fälten motsvarar koden i [arcgislayerform.jsx](https://github.com/matself/Hajk/blob/master/apps/admin/src/views/layerforms/arcgislayerform.jsx), funktionen `render()`. Fält märkta med `*` i UI:t är obligatoriska.
+Fälten motsvarar koden i [`arcgislayerform.jsx`](https://github.com/matself/Hajk/blob/master/apps/admin/src/views/layerforms/arcgislayerform.jsx), funktionen `render()`. Fält märkta med `*` i UI:t är obligatoriska.
 
 **OBS:** Till skillnad från WMS och Vektor har ArcGIS-formulärets Inforuta *inte* fått den nya WYSIWYG-editorn (se [WMS-lagerinställningar](WMS-lagerinställningar)) — det är fortfarande en ren textruta, se nedan.
 

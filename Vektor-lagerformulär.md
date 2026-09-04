@@ -2,7 +2,7 @@
 
 Formuläret i Admin (Lagerhanteraren) för att lägga till och redigera Vektor-lager (WFS eller GeoJSON). Till skillnad från WMS finns ingen separat per-lager-dialog — samtliga inställningar, inklusive Inforuta, ligger direkt i det här formuläret.
 
-Fälten motsvarar koden i [vectorlayerform.jsx](https://github.com/matself/Hajk/blob/master/apps/admin/src/views/layerforms/vectorlayerform.jsx), funktionen `render()`. Fält märkta med `*` i UI:t är obligatoriska.
+Fälten motsvarar koden i [`vectorlayerform.jsx`](https://github.com/matself/Hajk/blob/master/apps/admin/src/views/layerforms/vectorlayerform.jsx), funktionen `render()`. Fält märkta med `*` i UI:t är obligatoriska.
 
 ## Anslutning
 

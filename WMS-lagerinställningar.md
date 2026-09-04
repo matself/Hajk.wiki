@@ -9,6 +9,8 @@ Formuläret där du kommer ifrån (anslutning, request-inställningar, val av su
 **Visningsnamn**
 Namnet som visas för lagret i Lagerhanterarens lagerlista i Klienten. Påverkar inte vilket lager som hämtas från WMS-tjänsten (det styrs av lagrets tekniska namn/id, satt när lagret lades till).
 
+Förifylls med sublagrets titel från capabilities när lagret bockas i, och kan sedan skrivas om fritt. Lager som lades till innan detta började gälla kan ha tomt Visningsnamn kvar; sådana lager visas i Klienten med sitt tekniska lagernamn tills fältet fylls i.
+
 **Inforuta**
 HTML-mallen som visas i infoklick-popupen när användaren klickar på ett objekt i lagret i kartan (inte att förväxla med informationsikonen (i) i lagerlistan, se Infodokument i [WMS-lagerformulär](WMS-lagerformulär)). Fältet skickas som `infobox` till Klienten och kan innehålla `{attributnamn}`-platshållare, villkorsblock, filter m.m. — se [Infoklick-Mallformat](Infoklick-Mallformat) för hela syntaxen.
 
@@ -68,4 +70,4 @@ Namnet på geometri-kolumnen i den underliggande datakällan, så att sök-/info
 
 ---
 
-*Detta dokument beskriver läget i koden per 2026-08-04. Om fälten ändras i `wmslayerform.jsx` bör denna guide uppdateras i samma PR.*
+*Detta dokument beskriver läget i koden per 2026-09-02. Om fälten ändras i `wmslayerform.jsx` bör denna guide uppdateras i samma PR.*
