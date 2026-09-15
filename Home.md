@@ -21,6 +21,10 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 
 - [[Dokumenthanteraren-(admin-flik)]] — den fristående toppnivåfliken där dokument/kapitel faktiskt skrivs. Inte att förväxla med verktyget nedan som råkar heta likadant.
 
+## Söklager
+
+- [[Söklager]] — konsolen som samlar och redigerar alla sökkällor (söklager och WMS-underlager med sökkonfiguration) på ett ställe; ersätter Söktjänster-fliken, som nu är dold men orörd i koden
+
 ## Verktyg
 
 - [[Verktyg]] — översikt: det gemensamma mönstret alla verktygsformulär delar

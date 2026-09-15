@@ -16,6 +16,9 @@
 **Dokumenthanteraren (Admin-flik)**
 - [[Dokumenthanteraren-(admin-flik)]]
 
+**Söklager**
+- [[Söklager]]
+
 **Verktyg**
 - [[Verktyg]]
 - [[Verktyg-Rita]]
