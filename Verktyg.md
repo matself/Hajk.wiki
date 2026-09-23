@@ -41,7 +41,7 @@ Det här är panelen som öppnas via knappen **Verktyg** i [Kartinställningar](
 | print           | Utskrift                                          | `tools/print.jsx`                 |      |
 | coordinates     | Visa koordinat                                    | `tools/coordinates.jsx`           |      |
 
-**Inte längre valbara i Admin** (koden finns kvar i repot men importen är utkommenterad i `tooloptions.jsx`): `draw` (ersatt av `sketch`), `measure` (ersatt av `measurer`), `export` (ersatt av `print`), `informative` (ersatt av `documenthandler`), `geosuiteexport`. De tre första är formellt dokumenterade i [deprecated-plugins.md](deprecated-plugins.md) — `export`/`geosuiteexport` är avstängda men inte upptagna där.
+**Inte längre valbara i Admin** (koden finns kvar i repot men importen är utkommenterad i `tooloptions.jsx`): `draw` (ersatt av `sketch`), `measure` (ersatt av `measurer`), `export` (ersatt av `print`), `informative` (ersatt av `documenthandler`), `geosuiteexport`. De tre första är formellt dokumenterade i [deprecated-plugins.md](https://github.com/matself/Hajk/blob/master/docs/deprecated-plugins.md) — `export`/`geosuiteexport` är avstängda men inte upptagna där.
 
 **Utanför verktygslistan:** korta meddelanden som visas när kartan laddas hanteras inte som ett verktyg alls, utan i klientens `appConfig.json`. Se [Meddelanden vid kartstart (announcements)](Meddelanden-vid-kartstart).
 

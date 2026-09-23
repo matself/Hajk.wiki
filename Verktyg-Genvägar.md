@@ -2,13 +2,15 @@
 
 Konfigurationsformulär: `apps/admin/src/views/tools/preset.jsx`, codename `preset`. Se [Verktyg](Verktyg) för det gemensamma mönstret. Skiljer sig från de flesta andra verktyg genom att det saknar Fönsterinställningar, Instruktion och "Synlig vid start" helt — koden för dessa finns kvar men är utkommenterad, så verktyget har bara en fast placering.
 
-Administratörsdefinierade genvägar (till skillnad från [Platser](Verktyg-Platser), som är användarens egna): en namngiven lista av fördefinierade kartlänkar (samma format som en delad länk från [Dela](Verktyg-Dela)-verktyget) som slutanvändaren kan klicka sig till direkt. Till skillnad från Platser bär länkarna med sig både plats och lagerurval i en och samma URL, precis som Platser gjorde innan det verktyget renodlades till att bara spara plats.
+Administratörsdefinierade genvägar (till skillnad från [Platser](Verktyg-Platser), som är användarens egna): en namngiven lista av fördefinierade platser som slutanvändaren kan klicka sig till direkt. I praktiken ett administratörsstyrt urval av Platser - en genväg flyttar bara kartan till en plats och rör aldrig tända lager eller bakgrundskarta, precis som Platser gör. Det finns ingen bekräftelsedialog, eftersom det aldrig finns något att varna för.
+
+Genvägen har alltid varit map-specifik (den konfigureras per karta), så det saknas motiv för att en genväg i en och samma karta skulle bära med sig ett annat lagerurval än en annan - därför gjordes detta medvetna val i stället för att göra lagerbytet valbart per genväg.
 
 - Aktiverad, Sorteringsordning — observera att **Sorteringsordning saknar verkan** för det här verktyget: det ritas som en fast kontrollknapp i klientens `App.jsx` och passerar aldrig insticksmotorn som sorterar på `index`. Se [Verktyg](Verktyg).
 - Tillträde
-- **Lägg till genväg** — Namn\* och Url\* (t.ex. `?m=map_1&x=147325.27&y=6398754.17&z=4&l=10`), läggs till i listan under. Se [Client-URL-parametrar](Client-URL-parametrar) för fullständig referens över URL-syntaxen, inklusive vilka parametrar som är obligatoriska för just genvägar.
+- **Lägg till genväg** — Namn\* och Url\*, läggs till i listan under. Klistra in **hela länken som [Dela](Verktyg-Dela)-verktyget skapar** (t.ex. `https://karta.kommun.se/?m=map_1&x=147325.27&y=6398754.17&z=4`) eller bara parameterdelen. Både frågeteckenform (`?...`) och hashform (`#...`, används när kartan har `enableAppStateInHash`) fungerar. Enda parametrarna som läses är `x`/`y`/`z` (kartläge) - finns `l`/`gl` (lagerurval) med i en inklistrad Dela-länk ignoreras de helt, det är inte ett fel. Se [Client-URL-parametrar](Client-URL-parametrar) för fullständig referens över URL-syntaxen.
 - **Lista över aktiva genvägar** — varje rad kan redigeras (pennikon) eller raderas inline.
 
 ---
 
-*Detta dokument beskriver läget i koden per 2026-08-24.*
+_Detta dokument beskriver läget i koden per 2026-09-21._

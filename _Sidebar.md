@@ -6,6 +6,7 @@
 - [[WMS-lagerinställningar]]
 - [[WMTS-lagerformulär]]
 - [[XYZ-lagerformulär]]
+- [[PMTiles-lagerformulär]]
 - [[Vektor-lagerformulär]]
 - [[ArcGIS-lagerformulär]]
 

@@ -1,6 +1,6 @@
 # Verktyg: Mät (measurer) — fältguide
 
-Konfigurationsformulär: `apps/admin/src/views/tools/measurer.jsx`, codename `measurer`. Ersätter det äldre `measure`-verktyget, se [deprecated-plugins.md](deprecated-plugins.md). Se [Verktyg](Verktyg) för det gemensamma mönstret.
+Konfigurationsformulär: `apps/admin/src/views/tools/measurer.jsx`, codename `measurer`. Ersätter det äldre `measure`-verktyget, se [deprecated-plugins.md](https://github.com/matself/Hajk/blob/master/docs/deprecated-plugins.md). Se [Verktyg](Verktyg) för det gemensamma mönstret.
 
 Formuläret består av:
 

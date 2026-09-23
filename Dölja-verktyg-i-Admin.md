@@ -72,7 +72,7 @@ Har det redan hänt finns två vägar tillbaka: ta tillfälligt bort verktyget u
 
 ## Skillnad mot uppströms utkommenterade verktyg
 
-Uppströms Hajk döljer verktyg genom att kommentera bort tre ställen i `tooloptions.jsx`: importen, `case`-grenen i `getActiveTool` och raden i `toolTypes`. Fem verktyg är avstängda på det sättet — `draw`, `measure`, `export`, `informative` och `geosuiteexport` (de tre första beskrivs i [deprecated-plugins.md](deprecated-plugins.md)).
+Uppströms Hajk döljer verktyg genom att kommentera bort tre ställen i `tooloptions.jsx`: importen, `case`-grenen i `getActiveTool` och raden i `toolTypes`. Fem verktyg är avstängda på det sättet — `draw`, `measure`, `export`, `informative` och `geosuiteexport` (de tre första beskrivs i [deprecated-plugins.md](https://github.com/matself/Hajk/blob/master/docs/deprecated-plugins.md)).
 
 De verktygen påverkas inte av `hiddenTools` och kan inte tas tillbaka via konfiguration. Att aktivera ett av dem kräver att alla tre ställena kommenteras in igen, plus en ombyggnad av Admin.
 

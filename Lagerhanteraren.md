@@ -5,10 +5,11 @@ Det här dokumentet beskriver skalet runt lagerformulären i Admin — fliken **
 - [WMS-lagerformulär](WMS-lagerformulär) + [WMS-lagerinställningar](WMS-lagerinställningar) (WMS)
 - [WMTS-lagerformulär](WMTS-lagerformulär) (WMTS)
 - [XYZ-lagerformulär](XYZ-lagerformulär) (XYZ)
+- [PMTiles-lagerformulär](PMTiles-lagerformulär) (PMTiles)
 - [Vektor-lagerformulär](Vektor-lagerformulär) (Vektor)
 - [ArcGIS-lagerformulär](ArcGIS-lagerformulär) (ArcGIS)
 
-Alla fem delar samma skal och samma Metadata/Infodokument-mönster (Tidslinjedatum finns bara för WMS/Vektor).
+Alla sex delar samma skal och samma Metadata/Infodokument-mönster (Tidslinjedatum finns bara för WMS/Vektor).
 
 ## Layout
 
