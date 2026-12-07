@@ -41,6 +41,8 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Visa-koordinat]]
 - [[Verktyg-Lagerjämförare]]
 - [[Verktyg-OSM-sökning]]
+- [[Verktyg-Adressök]]
+- [[Verktyg-Detaljplan]]
 - [[Verktyg-Infoklick]]
 - [[Infoklick-Mallformat]] — syntaxreferens för Inforuta/Infobox-mallarna (platshållare, villkorsblock, filter, länkar m.m.)
 - [[Verktyg-Informationsdialoger]]
@@ -49,6 +51,7 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Sök]]
 - [[Verktyg-Google-Street-View]]
 - [[Verktyg-Mapillary-gatuvy]]
+- [[Verktyg-Externa-kartlänkar]]
 
 ## Konfigurationsfiler
 
@@ -59,6 +62,8 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 ## Övrigt
 
 - [[Client-URL-parametrar]] — referens för parametrarna efter `#` som styr djuplänkar (`m`, `x`, `y`, `z`, `l`, `gl`, `f`, `p`, `q`, `q_pc`, `clean`, `enableAppStateInHash`), delad av Dela och Genvägar
+- [[Meddelanden-vid-kartstart]] — notiserna som visas när kartan laddas (`announcements` i `appConfig.json`)
+- [[Dölja-verktyg-i-Admin]] — vilka verktyg den här utgåvan döljer, och hur man visar dem (`hiddenTools`)
 
 ---
 
