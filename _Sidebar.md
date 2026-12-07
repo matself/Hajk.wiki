@@ -46,6 +46,11 @@
 - [[Verktyg-Mapillary-gatuvy]]
 - [[Verktyg-Externa-kartlänkar]]
 
+**Konfigurationsfiler**
+- [[Konfigurationsfiler-appConfig-och-config]]
+- [[Lagerregistret]]
+- [[Kartfiler]]
+
 **Övrigt**
 - [[Client-URL-parametrar]]
 - [[Meddelanden-vid-kartstart]]

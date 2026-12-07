@@ -50,9 +50,15 @@ Fältguider för Admin-gränssnittet i den här forken, skrivna direkt mot koden
 - [[Verktyg-Google-Street-View]]
 - [[Verktyg-Mapillary-gatuvy]]
 
+## Konfigurationsfiler
+
+- [[Konfigurationsfiler-appConfig-och-config]] — de handskrivna filerna för klienten och Admin
+- [[Lagerregistret]] — `layers.json`, för felsökning och enstaka handredigeringar
+- [[Kartfiler]] — `App_Data/<karta>.json`: kartinställningar, lagerträd och lagerreferenser
+
 ## Övrigt
 
-- [[Client-URL-parametrar]] — referens för query-/hash-parametrarna som styr djuplänkar (`m`, `x`, `y`, `z`, `l`, `gl`, `f`, `p`, `q`, `q_pc`, `clean`, `enableAppStateInHash`), delad av Dela och Genvägar
+- [[Client-URL-parametrar]] — referens för parametrarna efter `#` som styr djuplänkar (`m`, `x`, `y`, `z`, `l`, `gl`, `f`, `p`, `q`, `q_pc`, `clean`, `enableAppStateInHash`), delad av Dela och Genvägar
 
 ---
 

@@ -8,7 +8,7 @@ Genvägen har alltid varit map-specifik (den konfigureras per karta), så det sa
 
 - Aktiverad, Sorteringsordning — observera att **Sorteringsordning saknar verkan** för det här verktyget: det ritas som en fast kontrollknapp i klientens `App.jsx` och passerar aldrig insticksmotorn som sorterar på `index`. Se [Verktyg](Verktyg).
 - Tillträde
-- **Lägg till genväg** — Namn\* och Url\*, läggs till i listan under. Klistra in **hela länken som [Dela](Verktyg-Dela)-verktyget skapar** (t.ex. `https://karta.kommun.se/?m=map_1&x=147325.27&y=6398754.17&z=4`) eller bara parameterdelen. Både frågeteckenform (`?...`) och hashform (`#...`, används när kartan har `enableAppStateInHash`) fungerar. Enda parametrarna som läses är `x`/`y`/`z` (kartläge) - finns `l`/`gl` (lagerurval) med i en inklistrad Dela-länk ignoreras de helt, det är inte ett fel. Se [Client-URL-parametrar](Client-URL-parametrar) för fullständig referens över URL-syntaxen.
+- **Lägg till genväg** — Namn\* och Url\*, läggs till i listan under. Klistra in **hela länken som [Dela](Verktyg-Dela)-verktyget skapar** (t.ex. `https://karta.kommun.se/#m=map_1&x=147325.27&y=6398754.17&z=4`) eller bara parameterdelen. Både hashform (`#...`, den som Dela skapar) och äldre länkar i frågeteckenform (`?...`) fungerar. Enda parametrarna som läses är `x`/`y`/`z` (kartläge) - finns `l`/`gl` (lagerurval) med i en inklistrad Dela-länk ignoreras de helt, det är inte ett fel. Se [Client-URL-parametrar](Client-URL-parametrar) för fullständig referens över URL-syntaxen.
 - **Lista över aktiva genvägar** — varje rad kan redigeras (pennikon) eller raderas inline.
 
 ---
